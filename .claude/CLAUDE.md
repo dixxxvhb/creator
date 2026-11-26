@@ -112,7 +112,7 @@ EmptyState, ConfirmDialog, SearchInput
 | `/` | DashboardPage | Polished |
 | `/pieces` | PiecesPage | Polished (search, filter) |
 | `/pieces/new` | PieceSetupPage | Polished |
-| `/pieces/:id` | PieceDetailPage | Functional (needs decomposition) |
+| `/pieces/:id` | PieceDetailPage | Functional (decomposed 2026-06-12) |
 | `/pieces/:id/rehearse` | RehearsalPage | NEW — keyboard nav, notes overlay |
 | `/roster` | RosterPage | Polished (search, confirm dialog) |
 | `/seasons` | SeasonsPage | Polished (confirm dialog) |
@@ -155,7 +155,6 @@ EmptyState, ConfirmDialog, SearchInput
 - **Rehearsal Mode** (Mar 24): Full-screen rehearsal view with keyboard nav
 
 ### In Progress / Next Up
-- **PieceDetailPage Decomposition** — Split monolithic 13-modal page into FormationEditor, AudioSection, PieceNotesSection, PieceRosterSection
 - **Dancer-Facing Viewer** — Shareable read-only link for dancers to see their formations
 - **iOS Build Pipeline** — Generate Xcode project, app icon, test in simulator
 
